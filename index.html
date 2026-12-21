@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MT5 AI Bridge</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main>
+<header><div><small>HFM DEMO • READ ONLY</small><h1>MT5 AI Bridge</h1><p>Account monitor & market overview</p></div><span id="status" class="pill">CONNECTING…</span></header>
+<section class="grid">
+<article><label>Balance</label><strong id="balance">—</strong><small id="currency">Waiting for terminal</small></article>
+<article><label>Equity</label><strong id="equity">—</strong><small>Account equity</small></article>
+<article><label>Floating P/L</label><strong id="profit">—</strong><small>Open positions</small></article>
+</section>
+<section class="panel"><div class="panelhead"><h2>Open positions</h2><small id="updated">No data received</small></div>
+<div class="tablewrap"><table><thead><tr><th>Symbol</th><th>Side</th><th>Volume</th><th>Open price</th><th>P/L</th></tr></thead><tbody id="positions"><tr><td colspan="5">Waiting for MT5 desktop terminal…</td></tr></tbody></table></div></section>
+<section class="panel"><h2>Connection instructions</h2><ol><li>Deploy this API to a host that supports Python/FastAPI.</li><li>Set a secret environment variable named <code>BRIDGE_TOKEN</code>.</li><li>Run the supplied Expert Advisor in MT5 desktop and enter the API URL and token.</li></ol><p class="note">MT5 mobile cannot run Expert Advisors. This dashboard will not show live account data until a desktop MT5 terminal is running and sending updates.</p></section>
+<footer>Read-only monitor • No order placement • Demo testing only</footer>
+</main><script src="/static/app.js"></script></body></html>
